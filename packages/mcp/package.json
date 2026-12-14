@@ -1,0 +1,21 @@
+{
+  "name": "@deck-designer/mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing deck-designer projects and commands to Claude.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": { "deck-mcp": "./dist/bin.js" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "dependencies": {
+    "@deck-designer/cli": "workspace:*",
+    "@deck-designer/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "express": "^5.1.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3"
+  }
+}
