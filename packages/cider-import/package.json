@@ -1,0 +1,27 @@
+{
+  "name": "@deck-designer/cider-import",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-way converter from Cider deck folders to deck-designer projects.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "cider-import": "./src/cli.mjs"
+  },
+  "dependencies": {
+    "@fontsource/almendra-sc": "^5.3.0",
+    "@fontsource/arimo": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/cinzel-decorative": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/metamorphous": "^5.3.0",
+    "@fontsource/new-rocker": "^5.3.0",
+    "@fontsource/oswald": "^5.3.0",
+    "@fontsource/uncial-antiqua": "^5.3.0",
+    "csv-parse": "^5.6.0",
+    "csv-stringify": "^6.5.2",
+    "postcss": "^8.4.49",
+    "postcss-selector-parser": "^7.0.0",
+    "yaml": "^2.6.1"
+  }
+}
